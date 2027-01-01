@@ -1,4 +1,0 @@
-[
-  { "property": "mod.gnome-menus.subtle-hover", "label": "Soft accent highlight instead of solid", "type": "checkbox", "defaultValue": false },
-  { "property": "mod.gnome-menus.compact", "label": "Compact menu rows", "type": "checkbox", "defaultValue": false }
-]
