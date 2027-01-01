@@ -1,0 +1,21 @@
+[
+  {
+    "property": "mod.gnome-menus.radius",
+    "label": "Corner roundness (include px, e.g. 22px)",
+    "type": "string",
+    "defaultValue": "22px",
+    "placeholder": "22px"
+  },
+  {
+    "property": "mod.gnome-menus.subtle-hover",
+    "label": "Soft accent highlight instead of solid",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.gnome-menus.compact",
+    "label": "Compact menu rows",
+    "type": "checkbox",
+    "defaultValue": false
+  }
+]
