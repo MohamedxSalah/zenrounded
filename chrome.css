@@ -1,0 +1,72 @@
+/* GNOME Rounded Menus for Zen Browser
+   AccentColor / AccentColorText come from your GNOME accent setting. */
+
+:root {
+  --gm-radius: 14px;
+  --gm-item-radius: 8px;
+  --gm-row: 32px;
+  --gm-hover-bg: AccentColor;
+  --gm-hover-fg: AccentColorText;
+}
+
+@media -moz-pref("mod.gnome-menus.subtle-hover") {
+  :root {
+    --gm-hover-bg: color-mix(in srgb, AccentColor 25%, transparent);
+    --gm-hover-fg: light-dark(#1e1e1e, #ffffff);
+  }
+}
+
+@media -moz-pref("mod.gnome-menus.compact") {
+  :root { --gm-row: 26px; }
+}
+
+/* Menu surface (libadwaita popover colors) */
+menupopup {
+  --panel-background: light-dark(#ffffff, #36363a) !important;
+  --panel-color: light-dark(#1e1e1e, #ffffff) !important;
+  --panel-border-color: light-dark(rgb(0 0 0 / 0.12), rgb(255 255 255 / 0.1)) !important;
+  --panel-border-radius: var(--gm-radius) !important;
+  --panel-padding: 6px !important;
+}
+
+menupopup::part(content) {
+  border-radius: var(--gm-radius) !important;
+  padding: var(--panel-padding) !important;
+}
+
+/* Rows */
+menupopup menuitem,
+menupopup menu {
+  appearance: none !important;
+  min-height: var(--gm-row) !important;
+  margin: 1px 0 !important;
+  padding-block: 2px !important;
+  padding-inline: 10px !important;
+  border-radius: var(--gm-item-radius) !important;
+}
+
+menupopup menuitem[_moz-menuactive]:not([disabled]),
+menupopup menu[_moz-menuactive]:not([disabled]) {
+  background-color: var(--gm-hover-bg) !important;
+  color: var(--gm-hover-fg) !important;
+}
+
+/* Keep icons readable on the highlight */
+menupopup :is(menuitem, menu)[_moz-menuactive]:not([disabled]) .menu-icon {
+  -moz-context-properties: fill, stroke;
+  fill: currentColor !important;
+}
+
+menupopup menuseparator {
+  appearance: none !important;
+  margin: 5px 8px !important;
+  padding: 0 !important;
+  border-top: 1px solid var(--panel-border-color) !important;
+}
+
+/* Back / forward / reload / bookmark row */
+#context-navigation > menuitem {
+  justify-content: center !important;
+  min-width: 36px !important;
+  padding-inline: 8px !important;
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gnome-rounded-menus",
+  "name": "GNOME Rounded Menus",
+  "description": "Rounded, modern Zen context menus that follow your GNOME accent color.",
+  "homepage": "https://github.com/YOUR_USERNAME/zen-gnome-menus",
+  "author": "YOUR_USERNAME",
+  "version": "1.0.0",
+  "style": { "chrome": "chrome.css" },
+  "readme": "README.md",
+  "preferences": "preferences.json",
+  "fork": ["zen"],
+  "ai": "yes"
+}
